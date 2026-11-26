@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nest Egg — Household Budget</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo" aria-hidden="true">🥚</span>
+    <div>
+      <h1>Nest Egg</h1>
+      <p class="tagline">Every taka, every dollar — in its nest.</p>
+    </div>
+  </div>
+  <nav class="mainnav" aria-label="Sections">
+    <a href="#/dashboard" data-route="dashboard">Dashboard</a>
+    <a href="#/transactions" data-route="transactions">Transactions</a>
+    <a href="#/budgets" data-route="budgets">Budgets</a>
+    <a href="#/goals" data-route="goals">Goals</a>
+    <a href="#/reports" data-route="reports">Reports</a>
+  </nav>
+  <div class="month-picker">
+    <label for="monthSelect">Month</label>
+    <select id="monthSelect"></select>
+  </div>
+</header>
+<main id="view" class="view"></main>
+<footer class="foot">
+  <p>Nest Egg keeps your household budget on your own device — no account, no cloud, no ads. Data lives in this browser only.</p>
+  <p class="foot-note">Built for households that count every penny and still sleep well.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
